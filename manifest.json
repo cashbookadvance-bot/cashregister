@@ -1,0 +1,16 @@
+{
+  "name": "Cash Register",
+  "short_name": "Cash Register",
+  "description": "CSP Cash Register / Cashbook",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1f5e",
+  "theme_color": "#16389e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

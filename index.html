@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16389e">
+<title>Cash Register</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+html,body{margin:0;height:100%;background:#0e1f5e;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#f{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}
+#ld{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;gap:14px;text-align:center;padding:20px;transition:opacity .3s}
+#ld img{width:84px;height:84px;border-radius:20px}
+#ld .sp{width:30px;height:30px;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:r 1s linear infinite}
+@keyframes r{to{transform:rotate(360deg)}}
+#ld a{color:#fff;background:rgba(255,255,255,.18);padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;display:none}
+#ld.done{opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<iframe id="f" title="Cash Register" allow="clipboard-write; fullscreen"></iframe>
+<div id="ld">
+  <img src="icon-192.png" alt="">
+  <b style="font-size:20px">Cash Register</b>
+  <div class="sp"></div>
+  <a id="alt" href="https://script.google.com/macros/s/AKfycbyCVSX9-mmv6LxvAKt1UOVhNXZEWLbaZUves0LNvfw8mRT0SPddSrJI5o_ZM-LmoE3wdA/exec">App nahi khuli? Yahan dabayein</a>
+</div>
+<script>
+(function(){
+  var URL_='https://script.google.com/macros/s/AKfycbyCVSX9-mmv6LxvAKt1UOVhNXZEWLbaZUves0LNvfw8mRT0SPddSrJI5o_ZM-LmoE3wdA/exec';
+  var f=document.getElementById('f'),ld=document.getElementById('ld'),alt=document.getElementById('alt');
+  f.onload=function(){setTimeout(function(){ld.classList.add('done');},400);};
+  f.src=URL_;
+  setTimeout(function(){alt.style.display='inline-block';},9000);
+  if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+})();
+</script>
+</body>
+</html>
